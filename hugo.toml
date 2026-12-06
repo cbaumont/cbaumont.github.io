@@ -15,11 +15,11 @@ pagerSize = 10
   [[menu.header]]
     name = "blog"
     weight = 0
-    url = "blog"
+    url = "/post/"
   [[menu.header]]
     name = "about"
     weight = 1
-    url = "about"
+    url = "/about/"
 
 [params]
 sitedescription = 'My personal site/blog.'
