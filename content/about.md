@@ -4,6 +4,7 @@ description = "A little bit about me"
 date = "2024-02-17"
 aliases = ["about-me"]
 author = "Carlos Baumont"
+layout = "about"
 +++
 
 Olá! I'm a Brazilian software engineer based in the UK. I love building well-tested, reliable systems and I'm a firm believer that good automation and collaboration make great software possible.
