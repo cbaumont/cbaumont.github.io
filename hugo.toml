@@ -1,4 +1,4 @@
-baseURL = 'https://cbaumont.github.io/'
+baseURL = 'https://baumont.dev/'
 locale = 'en-us'
 title = 'Carlos Baumont'
 theme = 'nightfall'
