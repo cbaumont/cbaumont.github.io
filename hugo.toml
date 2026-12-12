@@ -27,7 +27,7 @@ openLinksInNewTab = true
 displayDateFormat = "2006-01-02"
 
 user = "home"
-hostname = "cbaumont"
+hostname = "baumont"
 
 showMetadata = true
 showPublishedDate = true
